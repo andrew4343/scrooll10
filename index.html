@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Festive Scrolling Header</title>
+<style>
+  body {
+    background-color: transparent; /* Transparent for overlay */
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+  }
+
+  .scrolling-header {
+    position: absolute;
+    white-space: nowrap;
+    font-size: 2em;
+    color: #ff0000;
+    animation: scroll 60s linear infinite; /* slower scroll */
+  }
+
+  /* Optional sparkle effect using text-shadow */
+  .scrolling-header span {
+    text-shadow: 0 0 5px #fff, 0 0 10px #ff0, 0 0 15px #f0f, 0 0 20px #0ff;
+  }
+
+  @keyframes scroll {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+
+  .line {
+    display: block;
+  }
+</style>
+</head>
+<body>
+<div class="scrolling-header">
+  <span class="line">🎄🎉🛷 Scooter’s Christmas Pajama Bash Live from Brownwood Paddock Square 🎄🎉🛷</span>
+  <span class="line">🎁✨ The Villages, Florida — Fun, Music & Holiday Vibes! ✨🎁</span>
+</div>
+</body>
+</html>
